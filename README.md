@@ -15,6 +15,6 @@ A student who loves programming.
 ![Alacritty](https://img.shields.io/badge/alacritty-black?style=for-the-badge&logo=alacritty)
 
 ## Fields & Categories I am interested in
-- System Software
-- Tools
+- Programming Languages
+- Computer Graphics
 - Operating Systems
