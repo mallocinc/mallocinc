@@ -1,4 +1,4 @@
-# Hi, I'm mallocdotnvim
+# Hi, I'm mallocinc
 
 A student who loves programming.
 
